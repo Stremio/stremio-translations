@@ -2202,7 +2202,7 @@
 	"WEBSITE_IMPORT_ERROR_RATE_LIMIT": "Πάρα πολλές εισαγωγές. Δοκιμάστε ξανά αργότερα.",
 	"WEBSITE_IMPORT_ERROR_SESSION": "Η συνεδρία σας έληξε. Συνδεθείτε ξανά.",
 	"WEBSITE_IMPORT_ERROR_GENERIC": "Κάτι πήγε στραβά. Δοκιμάστε ξανά.",
-	"WEBSITE_IMPORT_ERROR_UNCERTAIN": "Δεν είμαστε σίγουροι ότι ολοκληρώθηκε η εισαγωγή. Ελέγξτε τα προφίλ σας πριν δοκιμάσετε ξανά."
+	"WEBSITE_IMPORT_ERROR_UNCERTAIN": "Δεν είμαστε σίγουροι ότι ολοκληρώθηκε η εισαγωγή. Ελέγξτε τα προφίλ σας πριν δοκιμάσετε ξανά.",
 	"WEBSITE_FACEBOOK": "Facebook",
 	"WEBSITE_SUPPORTER_PLAN": "Πλάνο Supporter",
 	"WEBSITE_DELETE_ALL": "Διαγραφή όλων",
