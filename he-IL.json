@@ -609,7 +609,7 @@
 	"SETTINGS_INTERFACE_LANGUAGE": "שפת ממשק",
 	"SETTINGS_SHOW_TITLE_UNDER_CATALOG_ITEMS": "Show title under catalog items",
 	"SETTINGS_PLAYER_SHOW_CLOCK": "Show the time on the player",
-	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "הצג סטיסטיקות בזמן הטעינה",
+	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "הצג סטטיסטיקות בזמן הטעינה",
 	"SETTINGS_SUBTITLES_SHOW_ONLY_PREFERRED_LANGS": "Show only preferred languages for subtitles",
 	"SETTINGS_LAUNCH_STARTUP": "הפעל בעת הפעלת המחשב",
 	"SETTINGS_VLC_DEFAULT": "לנגן עם vlc",
