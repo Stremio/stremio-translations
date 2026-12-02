@@ -609,6 +609,7 @@
 	"SETTINGS_INTERFACE_LANGUAGE": "Kasutajaliidese keel",
 	"SETTINGS_SHOW_TITLE_UNDER_CATALOG_ITEMS": "Show title under catalog items",
 	"SETTINGS_PLAYER_SHOW_CLOCK": "Show the time on the player",
+	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "Näita statistikat laadimise ajal",
 	"SETTINGS_SUBTITLES_SHOW_ONLY_PREFERRED_LANGS": "Show only preferred languages for subtitles",
 	"SETTINGS_LAUNCH_STARTUP": "Ava käivitamisel",
 	"SETTINGS_VLC_DEFAULT": "Esita VLC-ga",

@@ -609,6 +609,7 @@
 	"SETTINGS_INTERFACE_LANGUAGE": "Idioma da interface",
 	"SETTINGS_SHOW_TITLE_UNDER_CATALOG_ITEMS": "Mostrar nomes embaixo dos itens do catálogo",
 	"SETTINGS_PLAYER_SHOW_CLOCK": "Mostrar horário no reprodutor",
+	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "Mostrar estatísticas durante o carregamento",
 	"SETTINGS_SUBTITLES_SHOW_ONLY_PREFERRED_LANGS": "Mostrar apenas o idioma preferido para legendas",
 	"SETTINGS_LAUNCH_STARTUP": "Iniciar com o sistema",
 	"SETTINGS_VLC_DEFAULT": "Reproduzir no VLC",

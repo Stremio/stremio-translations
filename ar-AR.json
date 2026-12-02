@@ -609,6 +609,7 @@
 	"SETTINGS_INTERFACE_LANGUAGE": "لغة الواجهة",
 	"SETTINGS_SHOW_TITLE_UNDER_CATALOG_ITEMS": "عرض العنوان أسفل عناصر القائمة",
 	"SETTINGS_PLAYER_SHOW_CLOCK": "إظهار الساعة في المشغل",
+	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "عرض الإحصائيات أثناء التحميل",
 	"SETTINGS_SUBTITLES_SHOW_ONLY_PREFERRED_LANGS": "إظهار اللغات المفضلة فقط للترجمة",
 	"SETTINGS_LAUNCH_STARTUP": "ابدأ عند بدء التشغيل",
 	"SETTINGS_VLC_DEFAULT": "التشغيل بواسطة VLC",

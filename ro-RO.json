@@ -609,6 +609,7 @@
 	"SETTINGS_INTERFACE_LANGUAGE": "Limbă interfață",
 	"SETTINGS_SHOW_TITLE_UNDER_CATALOG_ITEMS": "Afișează titlu sub elementele din catalog",
 	"SETTINGS_PLAYER_SHOW_CLOCK": "Afișează timpul în player",
+	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "Afișare statistici în timpul încărcării",
 	"SETTINGS_SUBTITLES_SHOW_ONLY_PREFERRED_LANGS": "Afișează doar limbile preferate pentru subtitrări",
 	"SETTINGS_LAUNCH_STARTUP": "Lansați la pornire",
 	"SETTINGS_VLC_DEFAULT": "Redați cu VLC",

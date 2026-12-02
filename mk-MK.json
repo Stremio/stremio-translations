@@ -609,6 +609,7 @@
 	"SETTINGS_INTERFACE_LANGUAGE": "Јазик на интерфејс",
 	"SETTINGS_SHOW_TITLE_UNDER_CATALOG_ITEMS": "Show title under catalog items",
 	"SETTINGS_PLAYER_SHOW_CLOCK": "Show the time on the player",
+	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "Прикажи статистика додека се вчитува",
 	"SETTINGS_SUBTITLES_SHOW_ONLY_PREFERRED_LANGS": "Show only preferred languages for subtitles",
 	"SETTINGS_LAUNCH_STARTUP": "Вклучи при стартување",
 	"SETTINGS_VLC_DEFAULT": "Пушти со VLC",

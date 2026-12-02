@@ -609,6 +609,7 @@
 	"SETTINGS_INTERFACE_LANGUAGE": "Jazyk rozhrania",
 	"SETTINGS_SHOW_TITLE_UNDER_CATALOG_ITEMS": "Zobraziť názov pod položkami katalógu",
 	"SETTINGS_PLAYER_SHOW_CLOCK": "Zobraziť čas v prehrávači",
+	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "Zobrazovať štatistiky počas načítavania",
 	"SETTINGS_SUBTITLES_SHOW_ONLY_PREFERRED_LANGS": "Zobraziť iba preferované jazyky titulkov",
 	"SETTINGS_LAUNCH_STARTUP": "Spustiť pri štarte",
 	"SETTINGS_VLC_DEFAULT": "Prehrať pomocou VLC",

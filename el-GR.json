@@ -609,6 +609,7 @@
 	"SETTINGS_INTERFACE_LANGUAGE": "Γλώσσα εφαρμογής",
 	"SETTINGS_SHOW_TITLE_UNDER_CATALOG_ITEMS": "Εμφάνιση τίτλου κάτω από τα στοιχεία καταλόγου",
 	"SETTINGS_PLAYER_SHOW_CLOCK": "Εμφάνιση ώρας στο player",
+	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "Εμφάνιση στατιστικών κατά τη φόρτωση",
 	"SETTINGS_SUBTITLES_SHOW_ONLY_PREFERRED_LANGS": "Εμφάνιση μόνο προτιμώμενων γλωσσών για υπότιτλους",
 	"SETTINGS_LAUNCH_STARTUP": "Εκτέλεση κατά την εκκίνηση",
 	"SETTINGS_VLC_DEFAULT": "Αναπαραγωγή με VLC",

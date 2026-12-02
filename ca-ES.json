@@ -609,6 +609,7 @@
 	"SETTINGS_INTERFACE_LANGUAGE": "Llenguatge de la interfície",
 	"SETTINGS_SHOW_TITLE_UNDER_CATALOG_ITEMS": "Mostrar el títol sota els elements del catàleg",
 	"SETTINGS_PLAYER_SHOW_CLOCK": "Mostra el rellotge al reproductor",
+	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "Mostra les estadístiques mentre es carrega",
 	"SETTINGS_SUBTITLES_SHOW_ONLY_PREFERRED_LANGS": "Mostra només els idiomes preferits per als subtítols",
 	"SETTINGS_LAUNCH_STARTUP": "Iniciar a l'arrancar l'equip",
 	"SETTINGS_VLC_DEFAULT": "Reproduir amb VLC",
