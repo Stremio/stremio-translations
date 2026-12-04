@@ -609,7 +609,7 @@
 	"SETTINGS_INTERFACE_LANGUAGE": "ইন্টারফেস ভাষা",
 	"SETTINGS_SHOW_TITLE_UNDER_CATALOG_ITEMS": "ক্যাটালগ আইটেমের নিচে শিরোনাম দেখান",
 	"SETTINGS_PLAYER_SHOW_CLOCK": "প্লেয়ারে সময় দেখান",
-	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "লোড করার সময় পরিসংখ্যান দেখান",
+	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "Show statistics while loading",
 	"SETTINGS_SUBTITLES_SHOW_ONLY_PREFERRED_LANGS": "সাবটাইটেলের জন্য শুধুমাত্র পছন্দের ভাষা দেখান",
 	"SETTINGS_LAUNCH_STARTUP": "স্টার্টআপে চালু করুন",
 	"SETTINGS_VLC_DEFAULT": "VLC দিয়ে চালান",

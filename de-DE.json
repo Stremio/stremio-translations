@@ -609,7 +609,7 @@
 	"SETTINGS_INTERFACE_LANGUAGE": "Sprache",
 	"SETTINGS_SHOW_TITLE_UNDER_CATALOG_ITEMS": "Titel unter Katalogeinträgen anzeigen",
 	"SETTINGS_PLAYER_SHOW_CLOCK": "Uhrzeit im Player anzeigen",
-	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "Statistiken während des Ladens anzeigen",
+	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "Show statistics while loading",
 	"SETTINGS_SUBTITLES_SHOW_ONLY_PREFERRED_LANGS": "Nur bevorzugte Sprachen für Untertitel anzeigen",
 	"SETTINGS_LAUNCH_STARTUP": "Beim Start ausführen",
 	"SETTINGS_VLC_DEFAULT": "Mit VLC wiedergeben",

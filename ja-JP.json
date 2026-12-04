@@ -609,7 +609,7 @@
 	"SETTINGS_INTERFACE_LANGUAGE": "インターフェースの言語",
 	"SETTINGS_SHOW_TITLE_UNDER_CATALOG_ITEMS": "Show title under catalog items",
 	"SETTINGS_PLAYER_SHOW_CLOCK": "Show the time on the player",
-	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "ロード中に統計情報を表示",
+	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "Show statistics while loading",
 	"SETTINGS_SUBTITLES_SHOW_ONLY_PREFERRED_LANGS": "Show only preferred languages for subtitles",
 	"SETTINGS_LAUNCH_STARTUP": "起動時に起動する",
 	"SETTINGS_VLC_DEFAULT": "VLCで再生する",

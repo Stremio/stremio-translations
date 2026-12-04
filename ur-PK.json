@@ -609,7 +609,7 @@
 	"SETTINGS_INTERFACE_LANGUAGE": "انٹرفیس کی زبان",
 	"SETTINGS_SHOW_TITLE_UNDER_CATALOG_ITEMS": "Show title under catalog items",
 	"SETTINGS_PLAYER_SHOW_CLOCK": "Show the time on the player",
-	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "لوڈ ہوتے وقت شماریات دکھائیں",
+	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "Show statistics while loading",
 	"SETTINGS_SUBTITLES_SHOW_ONLY_PREFERRED_LANGS": "Show only preferred languages for subtitles",
 	"SETTINGS_LAUNCH_STARTUP": "شروع ہونے پر لانچ کریں",
 	"SETTINGS_VLC_DEFAULT": "VLC کے ساتھ چلائیں",

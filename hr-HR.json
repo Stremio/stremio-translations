@@ -609,7 +609,7 @@
 	"SETTINGS_INTERFACE_LANGUAGE": "Jezik sučelja",
 	"SETTINGS_SHOW_TITLE_UNDER_CATALOG_ITEMS": "Show title under catalog items",
 	"SETTINGS_PLAYER_SHOW_CLOCK": "Prikaži sat u playeru",
-	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "Prikaži statistiku tijekom učitavanja",
+	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "Show statistics while loading",
 	"SETTINGS_SUBTITLES_SHOW_ONLY_PREFERRED_LANGS": "Prikaži samo preferirane jezike za titlove",
 	"SETTINGS_LAUNCH_STARTUP": "Pokreni pri podizanju sustava",
 	"SETTINGS_VLC_DEFAULT": "Reproduciraj putem VLC-a",

@@ -609,7 +609,7 @@
 	"SETTINGS_INTERFACE_LANGUAGE": "Ngôn ngữ giao diện",
 	"SETTINGS_SHOW_TITLE_UNDER_CATALOG_ITEMS": "Hiện tiêu đề bên dưới các mục danh mục",
 	"SETTINGS_PLAYER_SHOW_CLOCK": "Hiện thời gian trên trình phát",
-	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "Hiển thị số liệu thống kê trong khi tải",
+	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "Show statistics while loading",
 	"SETTINGS_SUBTITLES_SHOW_ONLY_PREFERRED_LANGS": "Chỉ hiện các ngôn ngữ ưu tiên cho phụ đề",
 	"SETTINGS_LAUNCH_STARTUP": "Khởi chạy khi khởi động",
 	"SETTINGS_VLC_DEFAULT": "Phát bằng VLC",

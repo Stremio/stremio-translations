@@ -609,7 +609,7 @@
 	"SETTINGS_INTERFACE_LANGUAGE": "Jazyk uživatelského rozhraní",
 	"SETTINGS_SHOW_TITLE_UNDER_CATALOG_ITEMS": "Zobrazit název pod položkami katalogu",
 	"SETTINGS_PLAYER_SHOW_CLOCK": "Show the time on the player",
-	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "Zobrazovat statistiky během načítání",
+	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "Show statistics while loading",
 	"SETTINGS_SUBTITLES_SHOW_ONLY_PREFERRED_LANGS": "Show only preferred languages for subtitles",
 	"SETTINGS_LAUNCH_STARTUP": "Spustit při spuštění",
 	"SETTINGS_VLC_DEFAULT": "Přehrát pomocí VLC",
