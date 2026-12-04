@@ -609,6 +609,7 @@
 	"SETTINGS_INTERFACE_LANGUAGE": "Interface-taal",
 	"SETTINGS_SHOW_TITLE_UNDER_CATALOG_ITEMS": "Toon titel onder catalogus items",
 	"SETTINGS_PLAYER_SHOW_CLOCK": "Toon de klok in de videospeler",
+	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "Show statistics while loading",
 	"SETTINGS_SUBTITLES_SHOW_ONLY_PREFERRED_LANGS": "Toon alleen ondertitels in mijn voorkeurstalen",
 	"SETTINGS_LAUNCH_STARTUP": "Tijdens opstarten openen",
 	"SETTINGS_VLC_DEFAULT": "Met VLC afspelen",

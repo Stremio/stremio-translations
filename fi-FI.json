@@ -609,6 +609,7 @@
 	"SETTINGS_INTERFACE_LANGUAGE": "Käyttöliittymän kieli",
 	"SETTINGS_SHOW_TITLE_UNDER_CATALOG_ITEMS": "Näytä otsikko katalogikohteiden alla",
 	"SETTINGS_PLAYER_SHOW_CLOCK": "Näytä kellonaika soittimessa",
+	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "Show statistics while loading",
 	"SETTINGS_SUBTITLES_SHOW_ONLY_PREFERRED_LANGS": "Näytä vain ensisijaiset tekstityskielet",
 	"SETTINGS_LAUNCH_STARTUP": "Käynnistä käynnistyksen yhteydessä",
 	"SETTINGS_VLC_DEFAULT": "Toista VLC:ssä",

@@ -609,6 +609,7 @@
 	"SETTINGS_INTERFACE_LANGUAGE": "Arayüz Dili",
 	"SETTINGS_SHOW_TITLE_UNDER_CATALOG_ITEMS": "Katalog öğelerinin altında başlığı göster",
 	"SETTINGS_PLAYER_SHOW_CLOCK": "Oynatıcıda süreyi göster",
+	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "Show statistics while loading",
 	"SETTINGS_SUBTITLES_SHOW_ONLY_PREFERRED_LANGS": "Altyazılar için yalnızca tercih edilen dilleri göster",
 	"SETTINGS_LAUNCH_STARTUP": "Başlangıçta çalıştır",
 	"SETTINGS_VLC_DEFAULT": "VLC ile oynat",
