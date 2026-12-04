@@ -609,6 +609,7 @@
 	"SETTINGS_INTERFACE_LANGUAGE": "زبان رابط",
 	"SETTINGS_SHOW_TITLE_UNDER_CATALOG_ITEMS": "نمایش عنوان زیر آیتم‌های کاتالوگ",
 	"SETTINGS_PLAYER_SHOW_CLOCK": "نمایش زمان در پخش کننده",
+	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "Show statistics while loading",
 	"SETTINGS_SUBTITLES_SHOW_ONLY_PREFERRED_LANGS": "نمایش فقط زبان‌های برگزیده برای زیرنویس",
 	"SETTINGS_LAUNCH_STARTUP": "راه اندازی در هنگام شروع به کار",
 	"SETTINGS_VLC_DEFAULT": "پخش با VLC",

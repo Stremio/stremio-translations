@@ -609,6 +609,7 @@
 	"SETTINGS_INTERFACE_LANGUAGE": "Grænsefladesprog",
 	"SETTINGS_SHOW_TITLE_UNDER_CATALOG_ITEMS": "Vis titel under katalogelementer",
 	"SETTINGS_PLAYER_SHOW_CLOCK": "Vis tiden på afspilleren",
+	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "Show statistics while loading",
 	"SETTINGS_SUBTITLES_SHOW_ONLY_PREFERRED_LANGS": "Vis kun foretrukne sprog til undertekster",
 	"SETTINGS_LAUNCH_STARTUP": "Start ved opstart",
 	"SETTINGS_VLC_DEFAULT": "Afspil med VLC",
