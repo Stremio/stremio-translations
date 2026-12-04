@@ -1,5 +1,5 @@
 group = "com.github.Stremio"
-version = "1.58.0"
+version = "1.59.0"
 
 plugins {
     kotlin("multiplatform")
