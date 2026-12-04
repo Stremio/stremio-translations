@@ -2400,5 +2400,6 @@
 	"PLAYER_VIDEO_ERROR_93": "অনুরোধ করা ভিডিওটি পাওয়া যায়নি",
 	"PLAYER_VIDEO_ERROR_94": "অনুরোধ করা ভিডিওর মালিক এটি এমবেডেড প্লেয়ারে চালানোর অনুমতি দেননি",
 	"PLAYER_VIDEO_ERROR_100": "অবৈধ বার্তা পাওয়া গেছে",
-	"PLAYER_VIDEO_ERROR_101": "বার্তা পাঠাতে ব্যর্থ হয়েছে"
+	"PLAYER_VIDEO_ERROR_101": "বার্তা পাঠাতে ব্যর্থ হয়েছে",
+	"SETTINGS_PLAYER_LANDSCAPE_LOCK": "Lock player to landscape"
 }

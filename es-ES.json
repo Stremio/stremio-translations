@@ -2400,5 +2400,6 @@
 	"PLAYER_VIDEO_ERROR_93": "No se encontró el vídeo solicitado",
 	"PLAYER_VIDEO_ERROR_94": "El propietario del vídeo solicitado no permite reproducirlo en reproductores integrados",
 	"PLAYER_VIDEO_ERROR_100": "Se recibió un mensaje no válido",
-	"PLAYER_VIDEO_ERROR_101": "No se pudo enviar el mensaje"
+	"PLAYER_VIDEO_ERROR_101": "No se pudo enviar el mensaje",
+	"SETTINGS_PLAYER_LANDSCAPE_LOCK": "Lock player to landscape"
 }

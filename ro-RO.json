@@ -2400,5 +2400,6 @@
 	"PLAYER_VIDEO_ERROR_93": "Videoclipul solicitat nu a fost găsit",
 	"PLAYER_VIDEO_ERROR_94": "Proprietarul videoclipului solicitat nu permite redarea acestuia în playere încorporate",
 	"PLAYER_VIDEO_ERROR_100": "Mesaj invalid primit",
-	"PLAYER_VIDEO_ERROR_101": "Nu s-a putut trimite mesajul"
+	"PLAYER_VIDEO_ERROR_101": "Nu s-a putut trimite mesajul",
+	"SETTINGS_PLAYER_LANDSCAPE_LOCK": "Lock player to landscape"
 }

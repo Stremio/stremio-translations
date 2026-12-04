@@ -2400,5 +2400,6 @@
 	"PLAYER_VIDEO_ERROR_93": "Pyydettyä videota ei löytynyt",
 	"PLAYER_VIDEO_ERROR_94": "Pyydetyn videon omistaja ei salli sen toistamista upotetuissa soittimissa",
 	"PLAYER_VIDEO_ERROR_100": "Virheellinen viesti vastaanotettu",
-	"PLAYER_VIDEO_ERROR_101": "Viestin lähettäminen epäonnistui"
+	"PLAYER_VIDEO_ERROR_101": "Viestin lähettäminen epäonnistui",
+	"SETTINGS_PLAYER_LANDSCAPE_LOCK": "Lock player to landscape"
 }

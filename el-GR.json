@@ -2400,5 +2400,6 @@
 	"PLAYER_VIDEO_ERROR_93": "Το βίντεο που ζητήθηκε δεν βρέθηκε",
 	"PLAYER_VIDEO_ERROR_94": "Ο κάτοχος του βίντεο που ζητήθηκε δεν επιτρέπει την αναπαραγωγή του σε ενσωματωμένα προγράμματα αναπαραγωγής",
 	"PLAYER_VIDEO_ERROR_100": "Λήφθηκε μη έγκυρο μήνυμα",
-	"PLAYER_VIDEO_ERROR_101": "Η αποστολή του μηνύματος απέτυχε"
+	"PLAYER_VIDEO_ERROR_101": "Η αποστολή του μηνύματος απέτυχε",
+	"SETTINGS_PLAYER_LANDSCAPE_LOCK": "Lock player to landscape"
 }
