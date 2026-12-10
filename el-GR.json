@@ -2108,6 +2108,7 @@
 	"DOWNLOADS_RESUME": "Συνέχιση λήψης",
 	"DOWNLOADS_RETRY": "Επανάληψη λήψης",
 	"DOWNLOADS_REMOVE": "Αφαίρεση λήψης",
+	"DOWNLOADS_REMOVE_CONFIRM": "Sure?",
 	"DOWNLOADS_REMOVE_TITLE": "Αφαίρεση του «{{name}}» από τις λήψεις;",
 	"DOWNLOADS_REMOVE_SELECTED": "Αφαίρεση των επιλεγμένων λήψεων;",
 	"DOWNLOAD_REMOVED": "Η λήψη αφαιρέθηκε",
