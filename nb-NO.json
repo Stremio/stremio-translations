@@ -2108,6 +2108,7 @@
 	"DOWNLOADS_RESUME": "Resume download",
 	"DOWNLOADS_RETRY": "Retry download",
 	"DOWNLOADS_REMOVE": "Remove download",
+	"DOWNLOADS_REMOVE_CONFIRM": "Sure?",
 	"DOWNLOADS_REMOVE_TITLE": "Remove {{name}} from downloads?",
 	"DOWNLOADS_REMOVE_SELECTED": "Remove selected downloads?",
 	"DOWNLOAD_REMOVED": "Download removed",
