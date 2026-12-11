@@ -10,7 +10,7 @@ const {
   replaceBr
 } = require('./sanitize');
 
-const rootPath = 'android/src/commonMain/kotlin/com/stremio/translations';
+const rootPath = 'packages/android/src/commonMain/kotlin/com/stremio/translations';
 const stringsPath = path.join(rootPath, 'strings');
 const packageName = 'com.stremio.translations';
 
