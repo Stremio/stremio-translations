@@ -7,7 +7,8 @@
     "test": "npm run test:syntax && npm run test:keys",
     "test:syntax": "tape test/syntax",
     "test:keys": "tape test/keys",
-    "build:android": "node ./scripts/build-android.js"
+    "build:android": "node ./scripts/build-android.js",
+    "build:tizen": "node ./scripts/build-tizen.js"
   },
   "repository": {
     "type": "git",
