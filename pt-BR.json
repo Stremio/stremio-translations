@@ -717,6 +717,7 @@
 	"SETTINGS_SUPPORT": "Contate o suporte",
 	"SETTING_LANGUAGE": "Idioma",
 	"SETTINGS_BLUR_UNWATCHED_IMAGE": "Desfocar imagem de episódios não assistidos",
+	"SETTINGS_HIDE_SPOILERS": "Hide spoilers",
 	"SETTINGS_QUIT_ON_CLOSE": "Sair ao fechar",
 	"SETTINGS_PROFILE_LOCK_TIMEOUT": "Pedir pelo PIN de novo depois",
 	"SETTINGS_PROFILE_LOCK_ON_RESTART": "Ao reiniciar",

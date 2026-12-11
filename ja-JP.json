@@ -717,6 +717,7 @@
 	"SETTINGS_SUPPORT": "サポートに連絡",
 	"SETTING_LANGUAGE": "言語",
 	"SETTINGS_BLUR_UNWATCHED_IMAGE": "Blur unwatched episodes image",
+	"SETTINGS_HIDE_SPOILERS": "Hide spoilers",
 	"SETTINGS_QUIT_ON_CLOSE": "Quit on close",
 	"SETTINGS_PROFILE_LOCK_TIMEOUT": "Ask for PIN again after",
 	"SETTINGS_PROFILE_LOCK_ON_RESTART": "On restart",

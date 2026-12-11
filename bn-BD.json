@@ -717,6 +717,7 @@
 	"SETTINGS_SUPPORT": "সমর্থন পরিষেবার সাথে যোগাযোগ করুন",
 	"SETTING_LANGUAGE": "ভাষা",
 	"SETTINGS_BLUR_UNWATCHED_IMAGE": "না দেখা এপিসোডের ছবি ঝাপসা করুন",
+	"SETTINGS_HIDE_SPOILERS": "Hide spoilers",
 	"SETTINGS_QUIT_ON_CLOSE": "বন্ধ করার সময় প্রস্থান করুন",
 	"SETTINGS_PROFILE_LOCK_TIMEOUT": "পুনরায় পিন চাওয়ার সময়",
 	"SETTINGS_PROFILE_LOCK_ON_RESTART": "পুনরায় চালু করলে",

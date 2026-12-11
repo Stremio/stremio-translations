@@ -717,6 +717,7 @@
 	"SETTINGS_SUPPORT": "Kontaktovať podporu",
 	"SETTING_LANGUAGE": "Jazyk",
 	"SETTINGS_BLUR_UNWATCHED_IMAGE": "Rozmazať obrázok nepozretých epizód",
+	"SETTINGS_HIDE_SPOILERS": "Hide spoilers",
 	"SETTINGS_QUIT_ON_CLOSE": "Ukončiť po zatvorení",
 	"SETTINGS_PROFILE_LOCK_TIMEOUT": "Ask for PIN again after",
 	"SETTINGS_PROFILE_LOCK_ON_RESTART": "On restart",
