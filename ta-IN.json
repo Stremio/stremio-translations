@@ -278,6 +278,7 @@
 	"SUBTITLES_DISABLED": "முடக்கப்பட்டது",
 	"EXTERNAL_PLAYER_DISABLED": "முடக்கப்பட்டது",
 	"EXTERNAL_PLAYER_ALLOW_CHOOSING": "தேர்ந்தெடுக்க அனுமதி",
+	"PLAYER_TYPE_EXTERNAL": "External",
 	"EXTERNAL_PLAYER_HINT": "குறிப்பு: வெளிப்புற பிளேயரில் எப்போதும் திறக்க அனுமதிக்க ஒரு அமைப்பு உள்ளது",
 	"DONT_SHOW_AGAIN": "மீண்டும் காட்ட வேண்டாம்",
 	"SERVICE_INSTALL": "நிறுவு",

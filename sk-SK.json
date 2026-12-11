@@ -278,6 +278,7 @@
 	"SUBTITLES_DISABLED": "Vypnuté",
 	"EXTERNAL_PLAYER_DISABLED": "Vypnuté",
 	"EXTERNAL_PLAYER_ALLOW_CHOOSING": "Povoliť výber",
+	"PLAYER_TYPE_EXTERNAL": "External",
 	"EXTERNAL_PLAYER_HINT": "Tip: V nastaveniach môžete povoliť vždy otvárať vo vonkajšom prehrávači",
 	"DONT_SHOW_AGAIN": "Nezobrazovať znova",
 	"SERVICE_INSTALL": "Inštalovať",

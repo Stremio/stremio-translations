@@ -278,6 +278,7 @@
 	"SUBTITLES_DISABLED": "Išjungta",
 	"EXTERNAL_PLAYER_DISABLED": "Išjungta",
 	"EXTERNAL_PLAYER_ALLOW_CHOOSING": "Leisti pasirinkti",
+	"PLAYER_TYPE_EXTERNAL": "External",
 	"EXTERNAL_PLAYER_HINT": "Užuomina: nustatymuose galima įjungti, jog visada atidarytumėte su išoriniu grotuvu",
 	"DONT_SHOW_AGAIN": "Daugiau nerodyti",
 	"SERVICE_INSTALL": "Įdiegti",

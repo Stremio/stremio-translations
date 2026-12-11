@@ -278,6 +278,7 @@
 	"SUBTITLES_DISABLED": "Slået fra",
 	"EXTERNAL_PLAYER_DISABLED": "Slået fra",
 	"EXTERNAL_PLAYER_ALLOW_CHOOSING": "Tillad valg",
+	"PLAYER_TYPE_EXTERNAL": "External",
 	"EXTERNAL_PLAYER_HINT": "Tip: Der er en indstilling, der tillader altid åbning med ekstern afspiller",
 	"DONT_SHOW_AGAIN": "Vis ikke igen",
 	"SERVICE_INSTALL": "Installer",

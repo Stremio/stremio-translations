@@ -278,6 +278,7 @@
 	"SUBTITLES_DISABLED": "ਅਪਾਹਜ",
 	"EXTERNAL_PLAYER_DISABLED": "Disabled",
 	"EXTERNAL_PLAYER_ALLOW_CHOOSING": "Allow Choosing",
+	"PLAYER_TYPE_EXTERNAL": "External",
 	"EXTERNAL_PLAYER_HINT": "Hint: There is a setting to allow always opening with external player",
 	"DONT_SHOW_AGAIN": "Don't show again",
 	"SERVICE_INSTALL": "Install",

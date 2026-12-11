@@ -278,6 +278,7 @@
 	"SUBTITLES_DISABLED": "Wyłączone",
 	"EXTERNAL_PLAYER_DISABLED": "Wyłączone",
 	"EXTERNAL_PLAYER_ALLOW_CHOOSING": "Zezwalaj na wybór",
+	"PLAYER_TYPE_EXTERNAL": "External",
 	"EXTERNAL_PLAYER_HINT": "Wskazówka: Istnieje ustawienie pozwalające na otwieranie zawsze za pomocą zewnętrznego odtwarzacza",
 	"DONT_SHOW_AGAIN": "Nie pokazuj ponownie",
 	"SERVICE_INSTALL": "Zainstaluj",

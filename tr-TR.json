@@ -278,6 +278,7 @@
 	"SUBTITLES_DISABLED": "Etkisizleştirildi",
 	"EXTERNAL_PLAYER_DISABLED": "Etkisizleştirildi",
 	"EXTERNAL_PLAYER_ALLOW_CHOOSING": "Seçime İzin Ver",
+	"PLAYER_TYPE_EXTERNAL": "External",
 	"EXTERNAL_PLAYER_HINT": "İpucu: Her zaman harici oynatıcı ile açmaya izin veren bir ayar vardır.",
 	"DONT_SHOW_AGAIN": "Bir daha gösterme",
 	"SERVICE_INSTALL": "Yükle",

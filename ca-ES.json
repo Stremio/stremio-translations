@@ -278,6 +278,7 @@
 	"SUBTITLES_DISABLED": "Desactivat",
 	"EXTERNAL_PLAYER_DISABLED": "Desactivat",
 	"EXTERNAL_PLAYER_ALLOW_CHOOSING": "Permet Triar",
+	"PLAYER_TYPE_EXTERNAL": "External",
 	"EXTERNAL_PLAYER_HINT": "Pista: hi ha una configuració per permetre l'obertura sempre amb un reproductor extern",
 	"DONT_SHOW_AGAIN": "No tornis a mostrar",
 	"SERVICE_INSTALL": "Instal·lar",

@@ -278,6 +278,7 @@
 	"SUBTITLES_DISABLED": "غیر فعال",
 	"EXTERNAL_PLAYER_DISABLED": "غیر فعال",
 	"EXTERNAL_PLAYER_ALLOW_CHOOSING": "انتخاب کی اجازت دیں",
+	"PLAYER_TYPE_EXTERNAL": "External",
 	"EXTERNAL_PLAYER_HINT": "اشارہ: بیرونی پلیئر کے ساتھ ہمیشہ کھولنے کی سیٹنگ موجود ہے",
 	"DONT_SHOW_AGAIN": "دوبارہ نہ دکھائیں",
 	"SERVICE_INSTALL": "انسٹال کریں",

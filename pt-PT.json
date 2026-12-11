@@ -278,6 +278,7 @@
 	"SUBTITLES_DISABLED": "Desativado",
 	"EXTERNAL_PLAYER_DISABLED": "Desativado",
 	"EXTERNAL_PLAYER_ALLOW_CHOOSING": "Permitir a escolha",
+	"PLAYER_TYPE_EXTERNAL": "External",
 	"EXTERNAL_PLAYER_HINT": "Dica: existe uma definição que permite abrir sempre com um leitor externo",
 	"DONT_SHOW_AGAIN": "Não mostrar novamente",
 	"SERVICE_INSTALL": "Instalar",

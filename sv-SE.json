@@ -278,6 +278,7 @@
 	"SUBTITLES_DISABLED": "Inaktiverat",
 	"EXTERNAL_PLAYER_DISABLED": "Inaktiverat",
 	"EXTERNAL_PLAYER_ALLOW_CHOOSING": "Tillåt val",
+	"PLAYER_TYPE_EXTERNAL": "External",
 	"EXTERNAL_PLAYER_HINT": "Tips: I inställningarna kan du välja att alltid öppna videor i en extern spelare.",
 	"DONT_SHOW_AGAIN": "Visa inte igen",
 	"SERVICE_INSTALL": "Installera",
