@@ -717,6 +717,7 @@
 	"SETTINGS_SUPPORT": "Contacter l’assistance",
 	"SETTING_LANGUAGE": "Langue",
 	"SETTINGS_BLUR_UNWATCHED_IMAGE": "Flouter l'image des épisodes non regardés",
+	"SETTINGS_HIDE_SPOILERS": "Masquer les spoilers",
 	"SETTINGS_QUIT_ON_CLOSE": "Quitter à la fermeture",
 	"SETTINGS_PROFILE_LOCK_TIMEOUT": "Redemander le code PIN après",
 	"SETTINGS_PROFILE_LOCK_ON_RESTART": "Au redémarrage",

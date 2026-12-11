@@ -717,6 +717,7 @@
 	"SETTINGS_SUPPORT": "ஆதரவைத் தொடர்பு கொள்",
 	"SETTING_LANGUAGE": "மொழி",
 	"SETTINGS_BLUR_UNWATCHED_IMAGE": "பார்க்காத அத்தியாயங்கள் படத்தைத் தெளிவற்றதாக்கு",
+	"SETTINGS_HIDE_SPOILERS": "Hide spoilers",
 	"SETTINGS_QUIT_ON_CLOSE": "மூடும்போது வெளியேறு",
 	"SETTINGS_PROFILE_LOCK_TIMEOUT": "Ask for PIN again after",
 	"SETTINGS_PROFILE_LOCK_ON_RESTART": "On restart",

@@ -717,6 +717,7 @@
 	"SETTINGS_SUPPORT": "Contactar suport",
 	"SETTING_LANGUAGE": "Llenguatge",
 	"SETTINGS_BLUR_UNWATCHED_IMAGE": "Desenfoca la imatge dels episodis no vistos",
+	"SETTINGS_HIDE_SPOILERS": "Hide spoilers",
 	"SETTINGS_QUIT_ON_CLOSE": "Surt al tancar",
 	"SETTINGS_PROFILE_LOCK_TIMEOUT": "Torna a demanar el PIN al cap de",
 	"SETTINGS_PROFILE_LOCK_ON_RESTART": "En reiniciar",

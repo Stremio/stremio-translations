@@ -717,6 +717,7 @@
 	"SETTINGS_SUPPORT": "Soporte",
 	"SETTING_LANGUAGE": "Idioma",
 	"SETTINGS_BLUR_UNWATCHED_IMAGE": "Desenfocar imágenes de episodios por ver",
+	"SETTINGS_HIDE_SPOILERS": "Hide spoilers",
 	"SETTINGS_QUIT_ON_CLOSE": "Salir al cerrar",
 	"SETTINGS_PROFILE_LOCK_TIMEOUT": "Preguntar por un PIN de nuevo después de",
 	"SETTINGS_PROFILE_LOCK_ON_RESTART": "Al reiniciar",
