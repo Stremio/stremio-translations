@@ -278,6 +278,7 @@
 	"SUBTITLES_DISABLED": "Poistettu käytöstä",
 	"EXTERNAL_PLAYER_DISABLED": "Poistettu käytöstä",
 	"EXTERNAL_PLAYER_ALLOW_CHOOSING": "Salli valitseminen",
+	"PLAYER_TYPE_EXTERNAL": "External",
 	"EXTERNAL_PLAYER_HINT": "Vihje: Asetuksissa on valinta, jolla videot voi aina avata ulkoisessa soittimessa",
 	"DONT_SHOW_AGAIN": "Älä näytä uudelleen",
 	"SERVICE_INSTALL": "Asenna",

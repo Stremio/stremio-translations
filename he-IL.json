@@ -278,6 +278,7 @@
 	"SUBTITLES_DISABLED": "מבוטל",
 	"EXTERNAL_PLAYER_DISABLED": "מבוטל",
 	"EXTERNAL_PLAYER_ALLOW_CHOOSING": "אפשר בחירה",
+	"PLAYER_TYPE_EXTERNAL": "External",
 	"EXTERNAL_PLAYER_HINT": "טיפ: יש הגדרה לאפשר פתיחה תמיד עם נגן חיצוני",
 	"DONT_SHOW_AGAIN": "אל תציג שוב",
 	"SERVICE_INSTALL": "התקנה",

@@ -278,6 +278,7 @@
 	"SUBTITLES_DISABLED": "Вимкнено",
 	"EXTERNAL_PLAYER_DISABLED": "Вимкнено",
 	"EXTERNAL_PLAYER_ALLOW_CHOOSING": "Дозволити вибір",
+	"PLAYER_TYPE_EXTERNAL": "External",
 	"EXTERNAL_PLAYER_HINT": "Підказка: існує налаштування, яке дозволяє завжди відкривати за допомогою зовнішнього програвача",
 	"DONT_SHOW_AGAIN": "Більше не показувати",
 	"SERVICE_INSTALL": "Встановити",

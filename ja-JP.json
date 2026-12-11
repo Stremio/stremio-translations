@@ -278,6 +278,7 @@
 	"SUBTITLES_DISABLED": "無効化",
 	"EXTERNAL_PLAYER_DISABLED": "無効化",
 	"EXTERNAL_PLAYER_ALLOW_CHOOSING": "選択を許可",
+	"PLAYER_TYPE_EXTERNAL": "External",
 	"EXTERNAL_PLAYER_HINT": "ヒント: 常に外部プレーヤーで開くことができる設定があります",
 	"DONT_SHOW_AGAIN": "再度表示しない",
 	"SERVICE_INSTALL": "インストール",

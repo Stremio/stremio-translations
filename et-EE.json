@@ -278,6 +278,7 @@
 	"SUBTITLES_DISABLED": "Keelatud",
 	"EXTERNAL_PLAYER_DISABLED": "Keelatud",
 	"EXTERNAL_PLAYER_ALLOW_CHOOSING": "Luba valik",
+	"PLAYER_TYPE_EXTERNAL": "External",
 	"EXTERNAL_PLAYER_HINT": "Vihje: Seade, mis võimaldab alati avada välises esitajas",
 	"DONT_SHOW_AGAIN": "Ära näita enam",
 	"SERVICE_INSTALL": "Paigalda",

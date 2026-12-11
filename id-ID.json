@@ -278,6 +278,7 @@
 	"SUBTITLES_DISABLED": "Dimatikan",
 	"EXTERNAL_PLAYER_DISABLED": "Dimatikan",
 	"EXTERNAL_PLAYER_ALLOW_CHOOSING": "Perbolehkan memilih",
+	"PLAYER_TYPE_EXTERNAL": "External",
 	"EXTERNAL_PLAYER_HINT": "Petunjuk: Ada pengaturan untuk memperbolehkan selalu membuka dengan pemutar eksternal",
 	"DONT_SHOW_AGAIN": "Jangan tampilkan lagi",
 	"SERVICE_INSTALL": "Pasang",

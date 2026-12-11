@@ -278,6 +278,7 @@
 	"SUBTITLES_DISABLED": "معطل",
 	"EXTERNAL_PLAYER_DISABLED": "معطل",
 	"EXTERNAL_PLAYER_ALLOW_CHOOSING": "السماح بالاختيار",
+	"PLAYER_TYPE_EXTERNAL": "External",
 	"EXTERNAL_PLAYER_HINT": "تلميح: هناك إعداد للسماح بالفتح دائما مع مشغل خارجي",
 	"DONT_SHOW_AGAIN": "عدم الإظهار مرة أخرى",
 	"SERVICE_INSTALL": "تنزيل",

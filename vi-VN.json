@@ -278,6 +278,7 @@
 	"SUBTITLES_DISABLED": "Đã tắt",
 	"EXTERNAL_PLAYER_DISABLED": "Đã tắt",
 	"EXTERNAL_PLAYER_ALLOW_CHOOSING": "Cho phép chọn",
+	"PLAYER_TYPE_EXTERNAL": "External",
 	"EXTERNAL_PLAYER_HINT": "Gợi ý: Có một cài đặt cho phép luôn mở bằng trình phát bên ngoài",
 	"DONT_SHOW_AGAIN": "Không hiện lại",
 	"SERVICE_INSTALL": "Cài đặt",

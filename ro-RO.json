@@ -278,6 +278,7 @@
 	"SUBTITLES_DISABLED": "Dezactivate",
 	"EXTERNAL_PLAYER_DISABLED": "Dezactivat",
 	"EXTERNAL_PLAYER_ALLOW_CHOOSING": "Permite selectarea",
+	"PLAYER_TYPE_EXTERNAL": "External",
 	"EXTERNAL_PLAYER_HINT": "Sugestie: există o setare pentru a permite deschiderea întotdeauna cu playerul extern",
 	"DONT_SHOW_AGAIN": "Nu mai arăta",
 	"SERVICE_INSTALL": "Instalează",

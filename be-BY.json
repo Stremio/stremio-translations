@@ -278,6 +278,7 @@
 	"SUBTITLES_DISABLED": "Адключана",
 	"EXTERNAL_PLAYER_DISABLED": "Адключана",
 	"EXTERNAL_PLAYER_ALLOW_CHOOSING": "Дазволіць выбар",
+	"PLAYER_TYPE_EXTERNAL": "External",
 	"EXTERNAL_PLAYER_HINT": "Падказка: існуе налада, якая дазваляе заўсёды адкрываць у знешнім плэеры",
 	"DONT_SHOW_AGAIN": "Больш не паказваць",
 	"SERVICE_INSTALL": "Усталяваць",

@@ -278,6 +278,7 @@
 	"SUBTITLES_DISABLED": "নিষ্ক্রিয়",
 	"EXTERNAL_PLAYER_DISABLED": "নিষ্ক্রিয়",
 	"EXTERNAL_PLAYER_ALLOW_CHOOSING": "বেছে নেওয়ার অনুমতি দিন",
+	"PLAYER_TYPE_EXTERNAL": "External",
 	"EXTERNAL_PLAYER_HINT": "ইঙ্গিত: সর্বদা বাহ্যিক প্লেয়ারে খোলার অনুমতি দেওয়ার জন্য একটি সেটিং রয়েছে",
 	"DONT_SHOW_AGAIN": "আবার দেখাবেন না",
 	"SERVICE_INSTALL": "ইনস্টল করুন",

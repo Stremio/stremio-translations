@@ -278,6 +278,7 @@
 	"SUBTITLES_DISABLED": "Uitgeschakeld",
 	"EXTERNAL_PLAYER_DISABLED": "Uitgeschakeld",
 	"EXTERNAL_PLAYER_ALLOW_CHOOSING": "Kiezen toestaan",
+	"PLAYER_TYPE_EXTERNAL": "External",
 	"EXTERNAL_PLAYER_HINT": "Tip: Er is een instelling om altijd met de externe speler te openen",
 	"DONT_SHOW_AGAIN": "Niet meer tonen",
 	"SERVICE_INSTALL": "Installeren",

@@ -278,6 +278,7 @@
 	"SUBTITLES_DISABLED": "Ανενεργοί",
 	"EXTERNAL_PLAYER_DISABLED": "Απενεργοποιημένο",
 	"EXTERNAL_PLAYER_ALLOW_CHOOSING": "Να επιτρέπεται η επιλογή",
+	"PLAYER_TYPE_EXTERNAL": "External",
 	"EXTERNAL_PLAYER_HINT": "Συμβουλή: Υπάρχει μια ρύθμιση που επιτρέπει πάντα το άνοιγμα με εξωτερική συσκευή αναπαραγωγής",
 	"DONT_SHOW_AGAIN": "Να μην ξαναεμφανιστεί",
 	"SERVICE_INSTALL": "Εγκατάσταση",

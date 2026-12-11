@@ -278,6 +278,7 @@
 	"SUBTITLES_DISABLED": "Оневозможено",
 	"EXTERNAL_PLAYER_DISABLED": "Оневозможено",
 	"EXTERNAL_PLAYER_ALLOW_CHOOSING": "Дозволи избор",
+	"PLAYER_TYPE_EXTERNAL": "External",
 	"EXTERNAL_PLAYER_HINT": "Совет: Има поставка што дозволува секогаш отворање со надворешен плеер",
 	"DONT_SHOW_AGAIN": "Не прикажувај повторно",
 	"SERVICE_INSTALL": "Инсталирајте",

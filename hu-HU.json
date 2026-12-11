@@ -278,6 +278,7 @@
 	"SUBTITLES_DISABLED": "Tiltva",
 	"EXTERNAL_PLAYER_DISABLED": "Tiltva",
 	"EXTERNAL_PLAYER_ALLOW_CHOOSING": "Választás engedélyezése",
+	"PLAYER_TYPE_EXTERNAL": "External",
 	"EXTERNAL_PLAYER_HINT": "Tipp: Van egy beállítás, amely lehetővé teszi a mindig külső lejátszóval való megnyitást",
 	"DONT_SHOW_AGAIN": "Ne mutasd újra",
 	"SERVICE_INSTALL": "Telepítés",
