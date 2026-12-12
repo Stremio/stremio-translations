@@ -1,6 +1,6 @@
 {
   "name": "stremio-translations",
-  "version": "1.53.1",
+  "version": "1.64.0",
   "description": "Translation strings used for Stremio app",
   "main": "index.js",
   "scripts": {
@@ -8,7 +8,7 @@
     "test:syntax": "tape test/syntax",
     "test:keys": "tape test/keys",
     "build:android": "node ./scripts/build-android.js",
-    "build:kmm": "node ./scripts/build-kmm.js"
+    "build:tizen": "node ./scripts/build-tizen.js"
   },
   "repository": {
     "type": "git",

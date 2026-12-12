@@ -1,0 +1,32 @@
+<Project Sdk="Tizen.NET.Sdk/1.2.1">
+    <PropertyGroup>
+        <OutputType>Library</OutputType>
+        <TargetFramework>tizen80</TargetFramework>
+        <LangVersion>10.0</LangVersion>
+        <RootNamespace>Stremio.Translations</RootNamespace>
+        <NoWarn>$(NoWarn);NU5128</NoWarn>
+
+        <RepoRoot>$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)/../../'))</RepoRoot>
+        <PackageJson>$([System.IO.File]::ReadAllText('$(RepoRoot)package.json'))</PackageJson>
+        <Version>$([System.Text.RegularExpressions.Regex]::Match('$(PackageJson)', '"version":\s*"([^"]+)"').Groups[1].Value)</Version>
+
+        <GeneratedDir>$(RepoRoot)build/tizen/</GeneratedDir>
+        <OutputPath>$(MSBuildProjectDirectory)/bin/$(Configuration)/</OutputPath>
+        <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+
+        <NuspecFile>$(MSBuildProjectDirectory)/Stremio.Translations.Tizen.nuspec</NuspecFile>
+        <NuspecProperties>version=$(Version);configuration=$(Configuration)</NuspecProperties>
+        <NuspecBasePath>$(MSBuildProjectDirectory)</NuspecBasePath>
+        <IncludeBuildOutput>false</IncludeBuildOutput>
+        <PackageOutputPath>$(MSBuildProjectDirectory)/out/</PackageOutputPath>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Compile Include="$(GeneratedDir)Keys.cs" Link="Keys.cs" />
+        <Compile Include="$(GeneratedDir)Locales.cs" Link="Locales.cs" />
+    </ItemGroup>
+
+    <Target Name="BuildTizenTranslations" BeforeTargets="PrepareForBuild">
+        <Exec Command="npm run build:tizen" WorkingDirectory="$(RepoRoot)" />
+    </Target>
+</Project>

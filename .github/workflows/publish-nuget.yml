@@ -1,0 +1,51 @@
+name: Publish Nuget
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout
+      uses: actions/checkout@v4
+
+    - name: Setup NodeJS
+      uses: actions/setup-node@v4
+      with:
+        node-version: 24
+
+    - name: Setup Dotnet
+      uses: actions/setup-dotnet@v4
+      with:
+        dotnet-version: '8.0.x'
+
+    - name: Install NPM Dependencies
+      run: npm ci
+
+    - name: Package
+      run: dotnet pack packages/tizen -c Release
+
+    - name: Upload artifact
+      uses: actions/upload-artifact@v4
+      with:
+        name: nupkg
+        path: packages/tizen/out/*.nupkg
+        if-no-files-found: error
+
+    - name: NuGet Login
+      id: login
+      uses: NuGet/login@v1
+      with:
+        user: Stremio
+
+    - name: Publish to NuGet
+      run: dotnet nuget push packages/tizen/out/*.nupkg --api-key "$NUGET_API_KEY" --source https://api.nuget.org/v3/index.json --skip-duplicate
+      env:
+        NUGET_API_KEY: ${{ steps.login.outputs.NUGET_API_KEY }}
