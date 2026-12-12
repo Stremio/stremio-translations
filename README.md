@@ -37,7 +37,7 @@ Thank you!
 | lt-LT   | Lithuanian           | [@DevMantelis](https://github.com/DevMantelis)
 | mk-MK   | Macedonian           | [@Pitr44](https://github.com/Pitr44/) and Ivan Fonchev
 | my-BM   | Melayu               | Abdul Muhaimin Che Sohor
-| nl-NL   | Dutch                | [@Rubenoo](https://github.com/Rubenoo), [@Tbizla](https://github.com/Tbizla) and [@tjorim](https://github.com/tjorim)
+| nl-NL   | Dutch                | [@Rubenoo](https://github.com/Rubenoo), [@Tbizla](https://github.com/Tbizla), [@tjorim](https://github.com/tjorim) and [@TimNetherlands](https://github.com/TimNetherlands)
 | nn-NO   | Norwegian, Nynorsk   | [@skanin](https://github.com/skanin)
 | nb-NO   | Norwegian, Bokmål    | [@skanin](https://github.com/skanin)
 | pl-PL   | Polish               | [@yknomeh](https://github.com/yknomeh)
