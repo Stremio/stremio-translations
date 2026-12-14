@@ -1,0 +1,7 @@
+<Project>
+    <ItemGroup>
+        <TizenTpkUserIncludeFiles Include="$(MSBuildThisFileDirectory)translations/*.json">
+            <TizenTpkSubDir>res/translations</TizenTpkSubDir>
+        </TizenTpkUserIncludeFiles>
+    </ItemGroup>
+</Project>

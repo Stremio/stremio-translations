@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package>
+    <metadata>
+        <id>Stremio.Translations.Tizen</id>
+        <version>$version$</version>
+        <title>Stremio Translations for Tizen</title>
+        <authors>Stremio</authors>
+        <requireLicenseAcceptance>false</requireLicenseAcceptance>
+        <license type="expression">MIT</license>
+        <projectUrl>https://github.com/Stremio/stremio-translations/</projectUrl>
+        <description>Translation strings for Stremio Tizen client. Translations are installed into the TPK's res/translations/ directory and read with Stremio.Translations.Translator.</description>
+        <tags>stremio translations i18n tizen</tags>
+    </metadata>
+    <files>
+        <file src="bin/$configuration$/Stremio.Translations.Tizen.dll" target="lib/tizen80" />
+        <file src="Stremio.Translations.Tizen.targets" target="build/Stremio.Translations.Tizen.targets" />
+        <file src="../../build/tizen/translations/*.json" target="build/translations" />
+    </files>
+</package>

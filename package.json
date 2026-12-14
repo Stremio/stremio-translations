@@ -1,13 +1,14 @@
 {
   "name": "stremio-translations",
-  "version": "1.62.0",
+  "version": "1.64.0",
   "description": "Translation strings used for Stremio app",
   "main": "index.js",
   "scripts": {
     "test": "npm run test:syntax && npm run test:keys",
     "test:syntax": "tape test/syntax",
     "test:keys": "tape test/keys",
-    "build:android": "node ./scripts/build-android.js"
+    "build:android": "node ./scripts/build-android.js",
+    "build:tizen": "node ./scripts/build-tizen.js"
   },
   "repository": {
     "type": "git",
