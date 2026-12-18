@@ -173,6 +173,7 @@
 	"PLAYER_SUBTITLES_LANGUAGES": "Subtitles Languages",
 	"PLAYER_SUBTITLES_VARIANTS": "Subtitles Variants",
 	"PLAYER_SUBTITLES_SETTINGS": "Subtitles Settings",
+	"PLAYER_SUBTITLES_RELEASE_DETAILS": "Show subtitle release details",
 	"PLAYER_SUBTITLES_DISABLED": "Subtitles are disabled",
 	"PLAYER_SUBTITLES_VERTICAL_POSITION": "Vertical Position",
 	"PLAYER_SUBTITLES_LOADED": "Subtitles loaded",
