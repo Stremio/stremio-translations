@@ -243,6 +243,12 @@
 	"VIDEO_SCALE": "Videon skaalaus:",
 
 	"PLAYER_EXTERNAL_MESSAGE": "Jotta sisältöä voi toistaa ulkoisessa soittimessa keskeytyksettä, palvelimen on oltava käynnissä taustalla.",
+	"PLAYER_ACTION_REQUIRED": "Action required",
+	"PLAYER_ERROR_ALL_PLAYERS_FAILED": "All internal players failed to play this video",
+	"PLAYER_SWITCHING_TO": "Switching to %s",
+	"PLAYER_SUBTITLES_NO_TRACK": "No track selected",
+	"PLAYER_CHAPTER": "Chapter %s",
+	"PLAYER_DISPLAY_MODE_APPLIED": "Applied display mode %s",
 
 	"STREAMING_FROM": "suoratoistetaan lähteestä",
 	"CASTING_TO": "Suoratoistetaan kohteeseen",
