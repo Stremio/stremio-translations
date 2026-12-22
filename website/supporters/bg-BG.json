@@ -1,4 +1,5 @@
 {
+	"SETTINGS_ACCOUNT_SETTINGS": "Настройки на акаунта",
 	"WEBSITE_PAGE_DONATE_PLANS": "Планове",
 	"WEBSITE_SUBSCRIPTIONS_TITLE_PLANS": "Планове",
 	"WEBSITE_PROMOTION_BLACK_FRIDAY": "Черен петък",
@@ -113,7 +114,6 @@
 	"WEBSITE_CHECKOUT_PERIOD_ACTIVE_DESCRIPTION": "Текущият ти абонаментен период все още не е изтекъл. Можеш да преглеждаш и управляваш плана си от своя акаунт.",
 	"WEBSITE_CHECKOUT_LIFETIME_ACTIVE_TITLE": "Имаш доживотен план Supporter",
 	"WEBSITE_CHECKOUT_LIFETIME_ACTIVE_DESCRIPTION": "Доживотният ти план вече включва всички функции на Supporter, така че няма за какво да плащаш допълнително.",
-	"WEBSITE_SIGN_IN": "Вход",
 	"WEBSITE_GOT_IT": "Разбрах!",
 	"WEBSITE_CAREERS": "Кариери",
 	"WEBSITE_LOGGED_IN_AS": "Вход като",

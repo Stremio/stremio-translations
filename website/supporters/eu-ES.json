@@ -1,4 +1,6 @@
 {
+	"LOGIN_LABEL": "Hasi saioa",
+	"SETTINGS_ACCOUNT_SETTINGS": "Kontuaren ezarpenak",
 	"WEBSITE_ALL_FEATURES": "Funtzio guztiak",
 	"WEBSITE_REVIEWS": "iritzi",
 	"WEBSITE_GET_STREMIO_FOR_FREE": "Eskuratu Stremio doan",
@@ -124,7 +126,6 @@
 	"WEBSITE_CHECKOUT_PERIOD_ACTIVE_DESCRIPTION": "Uneko harpidetza-aldia ez da oraindik amaitu. Zure kontuan plana kontsultatu edo kudeatu dezakezu.",
 	"WEBSITE_CHECKOUT_LIFETIME_ACTIVE_TITLE": "Biziarteko babeslea zara",
 	"WEBSITE_CHECKOUT_LIFETIME_ACTIVE_DESCRIPTION": "Zure biziarteko planak babesleentzako funtzio guztiak ditu dagoeneko, beraz, ez duzu ezer gehiago ordaindu behar.",
-	"WEBSITE_SIGN_IN": "Hasi saioa",
 	"WEBSITE_GOT_IT": "Ulertuta!",
 	"WEBSITE_CAREERS": "Lan-eskaintzak",
 	"WEBSITE_LOGGED_IN_AS": "Saioa hasi duen erabiltzailea",

@@ -1,4 +1,5 @@
 {
+	"SETTINGS_ACCOUNT_SETTINGS": "Postavke računa",
 	"WEBSITE_PAGE_DONATE_PLANS": "Paketi",
 	"WEBSITE_LINK_ADDON_SDK": "SDK za dodatke",
 	"WEBSITE_SUBSCRIPTIONS_TITLE_PLANS": "Paketi",
@@ -115,7 +116,6 @@
 	"WEBSITE_CHECKOUT_PERIOD_ACTIVE_DESCRIPTION": "Vaše trenutačno razdoblje pretplate još nije završilo. Paket možete pregledati ili njime upravljati na svojem računu.",
 	"WEBSITE_CHECKOUT_LIFETIME_ACTIVE_TITLE": "Doživotni ste podupiratelj",
 	"WEBSITE_CHECKOUT_LIFETIME_ACTIVE_DESCRIPTION": "Vaš doživotni paket već uključuje sve značajke za podupiratelje pa nemate više što platiti.",
-	"WEBSITE_SIGN_IN": "Prijava",
 	"WEBSITE_GOT_IT": "Razumijem!",
 	"WEBSITE_CAREERS": "Karijere",
 	"WEBSITE_LOGGED_IN_AS": "Prijavljeni ste kao",

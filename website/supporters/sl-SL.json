@@ -1,5 +1,7 @@
 {
 	"TRY_AGAIN": "Poskusi znova",
+	"LOGIN_LABEL": "Prijava",
+	"SETTINGS_ACCOUNT_SETTINGS": "Nastavitve računa",
 	"WEBSITE_ALL_FEATURES": "Vse funkcije",
 	"WEBSITE_REVIEWS": "mnenj",
 	"WEBSITE_GET_STREMIO_FOR_FREE": "Brezplačno prenesite Stremio",
@@ -113,6 +115,7 @@
 	"WEBSITE_PLATFORM_DESKTOP": "Računalnik",
 	"WEBSITE_CHECKOUT_PLANS": "Naroči se",
 	"WEBSITE_CHECKOUT_ONCE_PLANS": "Plačaj enkrat",
+	"LANGUAGE": "Jezik",
 	"WEBSITE_PAYMENT_FAILED": "Plačilo ni uspelo",
 	"WEBSITE_CHECKOUT_TITLE": "Zaključek nakupa",
 	"WEBSITE_CHECKOUT_SUBTITLE": "Le še korak vas loči od vseh funkcij paketa Supporter.",
@@ -139,7 +142,6 @@
 	"WEBSITE_CHECKOUT_PERIOD_ACTIVE_DESCRIPTION": "Vaše trenutno naročniško obdobje se še ni izteklo. Paket si lahko ogledate ali ga upravljate v svojem računu.",
 	"WEBSITE_CHECKOUT_LIFETIME_ACTIVE_TITLE": "Imate doživljenjski paket Supporter",
 	"WEBSITE_CHECKOUT_LIFETIME_ACTIVE_DESCRIPTION": "Vaš doživljenjski paket že vključuje vse funkcije paketa Supporter, zato vam ni treba plačati ničesar več.",
-	"WEBSITE_SIGN_IN": "Prijava",
 	"WEBSITE_GOT_IT": "Razumem!",
 	"WEBSITE_CAREERS": "Zaposlitev",
 	"WEBSITE_LOGGED_IN_AS": "Prijavljeni kot",

@@ -1,4 +1,6 @@
 {
+	"LOGIN_LABEL": "Prisijungti",
+	"SETTINGS_ACCOUNT_SETTINGS": "Paskyros nustatymai",
 	"WEBSITE_PAGE_DONATE_PLANS": "Planai",
 	"WEBSITE_SUBSCRIPTIONS_TITLE_PLANS": "Planai",
 	"WEBSITE_PROMOTION_BLACK_FRIDAY": "Juodasis penktadienis",
@@ -114,7 +116,6 @@
 	"WEBSITE_CHECKOUT_PERIOD_ACTIVE_DESCRIPTION": "Dabartinis prenumeratos laikotarpis dar nesibaigė. Planą galite peržiūrėti arba tvarkyti savo paskyroje.",
 	"WEBSITE_CHECKOUT_LIFETIME_ACTIVE_TITLE": "Esate rėmėjas visam gyvenimui",
 	"WEBSITE_CHECKOUT_LIFETIME_ACTIVE_DESCRIPTION": "Jūsų planas visam gyvenimui jau apima visas rėmėjams skirtas funkcijas, todėl daugiau nieko mokėti nereikia.",
-	"WEBSITE_SIGN_IN": "Prisijungti",
 	"WEBSITE_GOT_IT": "Supratau!",
 	"WEBSITE_CAREERS": "Karjera",
 	"WEBSITE_LOGGED_IN_AS": "Prisijungta kaip",

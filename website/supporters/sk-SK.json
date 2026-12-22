@@ -1,4 +1,5 @@
 {
+	"LOGIN_LABEL": "Prihlásiť sa",
 	"WEBSITE_PAGE_DONATE_PLANS": "Plány",
 	"WEBSITE_SUBSCRIPTIONS_TITLE_PLANS": "Plány",
 	"WEBSITE_PROMOTION_NEW_YEAR": "Nový rok",
@@ -111,7 +112,6 @@
 	"WEBSITE_CHECKOUT_PERIOD_ACTIVE_DESCRIPTION": "Vaše aktuálne obdobie predplatného sa ešte neskončilo. Plán si môžete pozrieť alebo spravovať vo svojom účte.",
 	"WEBSITE_CHECKOUT_LIFETIME_ACTIVE_TITLE": "Máte doživotný plán Supporter",
 	"WEBSITE_CHECKOUT_LIFETIME_ACTIVE_DESCRIPTION": "Váš doživotný plán už zahŕňa všetky funkcie plánu Supporter, takže už nemusíte nič doplácať.",
-	"WEBSITE_SIGN_IN": "Prihlásiť sa",
 	"WEBSITE_GOT_IT": "Rozumiem!",
 	"WEBSITE_CAREERS": "Kariéra",
 	"WEBSITE_LOGGED_IN_AS": "Prihlásení ako",

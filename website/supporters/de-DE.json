@@ -1,4 +1,6 @@
 {
+	"LOGIN_LABEL": "Anmelden",
+	"SETTINGS_ACCOUNT_SETTINGS": "Kontoeinstellungen",
 	"WEBSITE_PAGE_HOME": "Startseite",
 	"WEBSITE_PAGE_DONATE_PLANS": "Tarife",
 	"WEBSITE_LINK_ADDON_SDK": "Addon-SDK",
@@ -114,7 +116,6 @@
 	"WEBSITE_CHECKOUT_PERIOD_ACTIVE_DESCRIPTION": "Ihr aktueller Abozeitraum ist noch nicht abgelaufen. Sie können Ihren Tarif in Ihrem Konto einsehen und verwalten.",
 	"WEBSITE_CHECKOUT_LIFETIME_ACTIVE_TITLE": "Sie sind Supporter auf Lebenszeit",
 	"WEBSITE_CHECKOUT_LIFETIME_ACTIVE_DESCRIPTION": "Ihr Tarif „Lebenslang“ umfasst bereits alle Supporter-Funktionen. Es fallen keine weiteren Zahlungen an.",
-	"WEBSITE_SIGN_IN": "Anmelden",
 	"WEBSITE_GOT_IT": "Verstanden!",
 	"WEBSITE_CAREERS": "Karriere",
 	"WEBSITE_LOGGED_IN_AS": "Angemeldet als",

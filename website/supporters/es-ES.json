@@ -1,4 +1,5 @@
 {
+	"LOGIN_LABEL": "Iniciar sesión",
 	"WEBSITE_PAGE_DONATE_PLANS": "Planes",
 	"WEBSITE_SUBSCRIPTIONS_TITLE_PLANS": "Planes",
 	"WEBSITE_PROMOTION_NEW_YEAR": "Año Nuevo",
@@ -78,6 +79,5 @@
 	"WEBSITE_CHECKOUT_PERIOD_ACTIVE_DESCRIPTION": "El periodo de suscripción actual aún no ha terminado. Puede consultar o gestionar su plan desde su cuenta.",
 	"WEBSITE_CHECKOUT_LIFETIME_ACTIVE_TITLE": "Es mecenas de por vida",
 	"WEBSITE_CHECKOUT_LIFETIME_ACTIVE_DESCRIPTION": "Su plan de por vida ya incluye todas las funcionalidades para mecenas, por lo que no tiene que pagar nada más.",
-	"WEBSITE_SIGN_IN": "Iniciar sesión",
 	"WEBSITE_PLANS_QUOTED_CURRENCY_NOTE": "Los precios se muestran en ${1}. En el momento del pago, su país de facturación determina los impuestos aplicables y el importe total que debe pagar."
 }
