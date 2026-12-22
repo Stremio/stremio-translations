@@ -228,6 +228,8 @@
 	"PLAYER_COPY_SUBTITLE_ID_ERROR": "Tekstitystunnuksen kopiointi epäonnistui",
 	"PLAYER_COPY_INFO_HASH_SUCCESS": "Infotiiviste kopioitiin leikepöydällesi",
 	"PLAYER_COPY_INFO_HASH_ERROR": "Infotiivisteen kopiointi epäonnistui",
+	"PLAYER_COPY_PLAYBACK_INFO_SUCCESS": "Playback info was copied to your clipboard",
+	"PLAYER_COPY_PLAYBACK_INFO_ERROR": "Failed to copy playback info",
 
 	"PLAYER_SKIP_INTRO": "Ohita intro",
 	"PLAYER_SKIP_OUTRO": "Ohita loppu",
@@ -1129,6 +1131,7 @@
 	"CTX_COPY_SHARE_LINK": "Kopioi jakolinkki",
 	"CTX_COPY_MAGNET_LINK": "Kopioi magnet-linkki",
 	"CTX_COPY_STREAM_LINK": "Kopioi suoratoistolinkki",
+	"CTX_COPY_PLAYBACK_INFO": "Copy playback info",
 	"CTX_COPY_VIDEO_DOWNLOAD_LINK": "Kopioi videon latauslinkki",
 	"CTX_DOWNLOAD_VIDEO": "Lataa tämä video",
 	"CTX_DOWNLOAD_SEASON": "Download season",
