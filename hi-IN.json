@@ -247,6 +247,7 @@
 	"PLAYER_SWITCHING_TO": "Switching to %s",
 	"PLAYER_SUBTITLES_NO_TRACK": "No track selected",
 	"PLAYER_CHAPTER": "Chapter %s",
+	"PLAYER_CHAPTERS": "Chapters",
 	"PLAYER_DISPLAY_MODE_APPLIED": "Applied display mode %s",
 	"PLAYER_ERROR_SOURCE_INVALID": "The stream source request is invalid (HTTP %s)",
 	"PLAYER_ERROR_SOURCE_UNAUTHORIZED": "The stream source did not authorize this request (HTTP %s)",
