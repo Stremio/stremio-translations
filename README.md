@@ -51,6 +51,7 @@ Thank you!
 | uk-UA   | Ukrainian            | [@landiadeto](https://github.com/landiadeto)
 | ur-PK   | Urdu                 | [@QwertyOfficial](https://github.com/QwertyOfficial) and [@hassanuwu](https://github.com/hassanuwu)
 | zh-CN   | Chinese              | [@shanyan-wcx](https://github.com/shanyan-wcx)
+| zh-TW   | Chinese (Traditional) | [@alanchan-io](https://github.com/alanchan-io)
 | ar-AR   | Arabic               | [@nalabdou](https://github.com/nalabdou), [@firassziedan](https://github.com/firassziedan) and [@dexter21767](https://github.com/dexter21767)
 | sl-SL   | Slovenian            | [@NVTTeam-DragoKraner](https://github.com/NVTTeam)
 | ne-NP   | Nepali               | [@kooolarpan](https://github.com/kooolarpan)
