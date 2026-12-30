@@ -645,7 +645,7 @@
 	"SETTINGS_INTERFACE_LANGUAGE": "Interfacetaal",
 	"SETTINGS_SHOW_TITLE_UNDER_CATALOG_ITEMS": "Titels tonen onder catalogusitems",
 	"SETTINGS_PLAYER_SHOW_CLOCK": "Klok tonen in speler",
-	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "Show statistics while loading",
+	"SETTINGS_PLAYER_SHOW_LOADING_STATISTICS": "Statistieken tonen tijdens laden",
 	"SETTINGS_SUBTITLES_SHOW_ONLY_PREFERRED_LANGS": "Alleen ondertitels in voorkeurstalen tonen",
 	"SETTINGS_LAUNCH_STARTUP": "Automatisch starten bij opstarten",
 	"SETTINGS_VLC_DEFAULT": "Afspelen met VLC",
